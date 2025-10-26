@@ -1,0 +1,33 @@
+TheDarkSide_VaderGX/
+│
+├── mod.json
+├── theme/
+│   ├── wallpaper.webm
+│   ├── sounds/
+│   │   ├── open.mp3
+│   │   └── close.mp3
+│   ├── cursor/
+│   │   ├── saber.cur
+│   │   └── saber.png
+│   └── colors.json
+└── preview.png
+
+{
+  "manifest_version": 3,
+  "name": "The Dark Side – Vader Aura (Cosmic Nebula Edition)",
+  "version": "1.0",
+  "description": "High-impact digital art theme featuring Darth Vader surrounded by a red cosmic nebula aura, with breathing sounds and ambient hum.",
+  "theme": {
+    "colors": {
+      "background": "#000000",
+      "foreground": "#FF0000",
+      "highlight": "#C20000"
+    },
+    "wallpaper": "theme/wallpaper.webm",
+    "sounds": {
+      "open_tab": "theme/sounds/open.mp3",
+      "close_tab": "theme/sounds/close.mp3"
+    },
+    "cursor": "theme/cursor/saber.cur"
+  }
+}
